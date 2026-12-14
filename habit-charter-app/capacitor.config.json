@@ -1,0 +1,14 @@
+{
+  "appId": "com.habitcharter.app",
+  "appName": "习惯章程",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#4F46E5"
+    }
+  }
+}

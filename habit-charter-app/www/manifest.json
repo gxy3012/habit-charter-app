@@ -1,0 +1,19 @@
+{
+  "name": "习惯章程 · 30天执行台",
+  "short_name": "习惯章程",
+  "description": "30天晚间习惯打卡、规划与执行计时、账号云端同步工具",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F7FB",
+  "theme_color": "#312E81",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
