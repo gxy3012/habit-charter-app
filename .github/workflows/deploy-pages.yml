@@ -30,7 +30,7 @@ jobs:
       - name: Upload www artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./www
+          path: ./habit-charter-app/www
 
       - name: Deploy to GitHub Pages
         id: deployment
