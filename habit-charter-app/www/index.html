@@ -846,7 +846,7 @@
       // 可选：打包 APK 前在此填入你的 Supabase 项目地址和 anon key，
       // 这样你和朋友安装后直接注册/登录即可同步，无需手动配置服务器地址。
       // =========================================================================
-      const DEFAULT_SUPABASE_URL = 'https://jscmrzuvlkwkpbfupkeu.supabase.co/rest/v1/';
+      const DEFAULT_SUPABASE_URL = 'https://jscmrzuvlkwkpbfupkeu.supabase.co/';
       const DEFAULT_SUPABASE_ANON_KEY = 'sb_publishable_aNof3QN2onK7sdeI5hcOkA_LbT_ixVr';
 
       const STORAGE_KEY = 'evening_habit_charter_v2';
@@ -1912,7 +1912,7 @@
           authErrorMsg.classList.remove('hidden');
         } finally {
           authSubmitBtn.disabled = false;
-          setAuthMode(authMode);
+          authSubmitBtn.textContent = authMode === 'login' ? '登录并开启云同步' : '注册新账号并同步';
         }
       });
 
